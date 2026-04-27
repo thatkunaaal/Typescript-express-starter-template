@@ -21,7 +21,7 @@ cd src
 ### 4. Initialise sequelize in your project.
 
 ```
-npx sequelize-cli init
+npx sequelize-cli init --force
 ```
 
 ### 5. Create a .env file and initialise the port vairable in it.
